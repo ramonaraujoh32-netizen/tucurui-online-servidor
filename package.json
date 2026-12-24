@@ -1,0 +1,13 @@
+{
+  "name": "tucurui-online-server",
+  "version": "1.0.0",
+  "description": "Servidor online do game do Ramon (Node + WebSocket, sem dependencias)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
